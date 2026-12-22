@@ -1,8 +1,16 @@
 from fastapi import FastAPI, Response, status
+from fastapi.middleware.cors import CORSMiddleware
 
+from lensai_backend.config import settings
 from lensai_backend.db import check_database
 
 app = FastAPI(title="LensAI API")
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=settings.cors_origins,
+    allow_methods=["GET"],
+)
 
 
 @app.get("/health")
