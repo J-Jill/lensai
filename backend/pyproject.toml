@@ -2,7 +2,6 @@
 name = "lensai-backend"
 version = "0.1.0"
 description = "LensAI API: LLM observability backend"
-readme = "README.md"
 authors = [
     { name = "Jillian Ramirez", email = "jillianswd@outlook.com" }
 ]
